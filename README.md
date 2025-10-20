@@ -1,5 +1,7 @@
 # 📄 Resume Management System (MERN Stack)
 
+[This is an interview task]
+
 A full-stack **Resume Management System** built using the **MERN stack (MongoDB, Express.js, React.js, Node.js)** that allows users to upload, parse, and manage resumes efficiently. The system includes authentication, file handling.
 
 ---
